@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para mi noviecitam</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Fredoka', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+    background-color: #ffe4e1;
+    background-image: url('img/fresa.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* 💌 CONTENEDOR RESPONSIVE */
+.contenedor-blanco {
+    background-color: white;
+
+    width: 90%;
+    max-width: 440px;
+
+    min-height: 600px;
+
+    padding: 2rem;
+    border-radius: 30px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+    border: 2px dashed #ffb6c1;
+    position: relative;
+
+    outline: 12px solid white;
+    box-sizing: border-box;
+}
+
+/* decoracion inferior */
+.contenedor-blanco::after {
+    content: "▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲";
+    position: absolute;
+    bottom: -10px;
+    color: #ffb6c1;
+    font-size: 10px;
+    letter-spacing: 2px;
+    opacity: 0.4;
+}
+
+/* 🖼️ IMAGEN */
+.marco-dibujo {
+    width: 180px;
+    height: 180px;
+
+    border: 2px solid #ffcad4;
+    border-radius: 25px;
+
+    overflow: hidden;
+    background-color: #fffafb;
+}
+
+.marco-dibujo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* 💖 TITULO */
+h1 {
+    color: #d63384;
+    font-size: clamp(1.8rem, 5vw, 2.5rem);
+    margin: 15px 0;
+    font-weight: 600;
+    line-height: 1.1;
+}
+
+/* 💌 CAJA */
+.caja-mi-amor {
+    border: 2px dashed #ffb6c1;
+    padding: 12px;
+    width: 90%;
+    background-color: #fff9fa;
+    border-radius: 10px;
+}
+
+.caja-mi-amor p {
+    margin: 0;
+    color: #d63384;
+    font-weight: 600;
+    font-size: 1.6rem;
+}
+
+/* ✨ TEXTO */
+.kaomojis-area {
+    margin: 10px 0;
+}
+
+.kaomoji-ojitos {
+    color: #555;
+    font-size: 1.3rem;
+}
+
+.instruccion {
+    color: #777;
+    font-size: 0.95rem;
+}
+
+/* 🔘 BOTON */
+.boton-next {
+    background-color: #ffb6c1;
+    color: white;
+
+    border: none;
+    padding: 15px 50px;
+
+    border-radius: 35px;
+
+    font-weight: 600;
+    cursor: pointer;
+
+    font-size: 1.1rem;
+
+    box-shadow: 0 6px 15px rgba(255, 182, 193, 0.4);
+}
+
+/* 📱 AJUSTE CELULAR */
+@media (max-width: 480px) {
+    .contenedor-blanco {
+        padding: 1.5rem;
+        border-radius: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor-blanco">
+
+    <div class="marco-dibujo">
+        <img src="img/a.jpg" alt="Cinnamoroll">
+    </div>
+
+    <h1> Holaa mi noviecitam <br> preciosa :3 </h1>
+
+    <div class="caja-mi-amor">
+        <p> te amooo mushisimooo <333 </p>
+    </div>
+
+    <div class="kaomojis-area">
+        <p class="kaomoji-ojitos">⸜(｡˃ ᵕ ˂ )⸝♡</p>
+        <p class="instruccion">¡¡Haz clic en el siguiente botón!! >⩊< </p>
+    </div>
+
+    <!-- 🔗 CONEXIÓN A PÁGINA 2 -->
+    <button class="boton-next" onclick="location.href='2.html'">
+        Siguiente!! ~w~
+    </button>
+
+</div>
+
+<!-- 💖 FIX: si recarga, vuelve aquí -->
+<script>
+if (performance.getEntriesByType("navigation")[0].type === "reload") {
+    window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

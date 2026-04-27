@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>carta</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Fredoka', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+    background-color: #ffe4e1;
+    background-image: url('img/fresa.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* 💌 CARTA */
+.carta-box {
+    background: white;
+    padding: 2rem;
+    border-radius: 25px;
+    text-align: center;
+
+    width: 90%;
+    max-width: 500px;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    border: 2px dashed #ffb6c1;
+}
+
+/* 🖼️ MARCO PERFECTO DE LA IMAGEN */
+.img-carta {
+    width: 100%;
+
+    border: 2px dashed #ff8fab; /* 💖 borde bien pegado */
+
+    border-radius: 18px;
+    overflow: hidden; /* 🔥 clave para que encaje perfecto */
+
+    background: #fffafc;
+    box-sizing: border-box;
+}
+
+/* IMAGEN */
+.img-carta img {
+    width: 100%;
+    height: auto;
+    display: block; /* elimina espacios raros */
+}
+
+/* ✨ TEXTO */
+.texto {
+    margin: 1.2rem 0;
+    color: #d63384;
+    font-size: clamp(1rem, 2.5vw, 1.3rem);
+}
+
+/* 🔘 BOTONES */
+.botones {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+button {
+    border: none;
+    padding: 0.8rem 1.6rem;
+    border-radius: 20px;
+    font-family: 'Fredoka';
+    font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-si {
+    background: #ff8fab;
+    color: white;
+}
+
+.btn-si:hover {
+    transform: scale(1.08);
+}
+
+.btn-no {
+    background: #80ed99;
+    color: white;
+    position: relative;
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 480px) {
+    .carta-box {
+        padding: 1.5rem;
+        border-radius: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="carta-box">
+
+    <!-- 💌 IMAGEN BIEN ENMARCADA -->
+    <div class="img-carta">
+        <img src="img/carta.webp" alt="carta">
+    </div>
+
+    <div class="texto">
+        ¿Quieres abrir la cartita? :3 <br>
+        (˵•́ ᴥ •̀˵)
+    </div>
+
+    <div class="botones">
+        <button class="btn-si" onclick="abrirCarta()">Siii :D </button>
+        <button class="btn-no" id="noBtn">No :< </button>
+    </div>
+
+</div>
+
+<script>
+function abrirCarta() {
+    window.location.href = "3.html";
+}
+
+const noBtn = document.getElementById("noBtn");
+
+function moverBoton() {
+    const x = Math.random() * 200 - 100;
+    const y = Math.random() * 200 - 100;
+
+    noBtn.style.transform = `translate(${x}px, ${y}px)`;
+}
+
+noBtn.addEventListener("mouseover", moverBoton);
+noBtn.addEventListener("touchstart", moverBoton);
+
+/* 💖 FIX: si recarga, vuelve a la página principal */
+if (performance.getEntriesByType("navigation")[0].type === "reload") {
+    window.location.href = "index.html"; // cambia a tu página principal si no se llama index.html
+}
+</script>
+
+</body>
+</html>
